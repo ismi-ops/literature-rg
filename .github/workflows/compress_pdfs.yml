@@ -4,9 +4,6 @@ name: Compress PDFs
 # stays under GitHub Pages' 1 GB limit. "dry-run" only reports the savings; "apply" replaces the files.
 # (Sync PDFs also runs this automatically for any new PDF over 15 MB.)
 on:
-  push:   # TEMPORARY: lets the dry run start from the branch before merge; removed before merging
-    branches: [claude/research-paper-agent-jwd3km]
-    paths: [.github/workflows/compress_pdfs.yml]
   workflow_dispatch:
     inputs:
       mode:

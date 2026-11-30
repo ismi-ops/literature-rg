@@ -2,7 +2,8 @@
 
 Each PDF at or above --min-mb is re-written with Ghostscript's "ebook" preset (images downsampled to
 150 dpi, text and links kept). The result replaces the original only when it
-  * has the same number of pages, and
+  * has the same number of pages,
+  * keeps at least 90% of the extractable text (nothing was dropped), and
   * is at least 15% smaller.
 Files that cannot be shrunk (already small, scans of text, protected PDFs Ghostscript refuses) are left alone.
 Every file looked at is remembered in pdfs/.compressed.json by content hash, so it is not retried on every run.
@@ -44,6 +45,14 @@ def page_count(path: Path) -> int | None:
         return None
     m = re.search(r"^Pages:\s+(\d+)", out, re.M)
     return int(m.group(1)) if m else None
+
+
+def word_count(path: Path) -> int | None:
+    try:
+        out = subprocess.run(["pdftotext", "-q", str(path), "-"], capture_output=True, text=True, timeout=120).stdout
+    except (OSError, subprocess.TimeoutExpired):
+        return None
+    return len(out.split())
 
 
 def gs_compress(src: Path, dst: Path) -> tuple[bool, str]:
@@ -98,6 +107,10 @@ def main():
             after = out.stat().st_size if ok else before
             if ok and pages_before is not None and page_count(out) != pages_before:
                 ok, why = False, "page count changed"
+            if ok:
+                words_before, words_after = word_count(path), word_count(out)
+                if words_before and words_before > 200 and (words_after or 0) < 0.9 * words_before:
+                    ok, why = False, "text was lost"
             if ok and after > before * (1 - MIN_SAVING):
                 ok, why = False, "not meaningfully smaller"
             result = "compressed" if ok else "kept"
