@@ -32,8 +32,13 @@ jobs:
           for attempt in 1 2 3 4 5 6; do
             git fetch origin main
             git reset --hard origin/main
+            # Big uploads are shrunk before they are published (the site may not exceed 1 GB).
+            if [ "$(python compress_pdfs.py --min-mb 15 --count-pending)" != "0" ]; then
+              command -v gs >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ghostscript poppler-utils; }
+              python compress_pdfs.py --min-mb 15
+            fi
             python sync_pdfs.py
-            git add papers.json index.html filters.json papers_data.json
+            git add pdfs papers.json index.html filters.json papers_data.json
             if git diff --cached --quiet; then
               echo "No changes to commit."
               exit 0

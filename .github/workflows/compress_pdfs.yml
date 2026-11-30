@@ -1,0 +1,70 @@
+name: Compress PDFs
+
+# Shrinks big PDFs in pdfs/ (Ghostscript "ebook" preset: images to 150 dpi, text and links kept) so the site
+# stays under GitHub Pages' 1 GB limit. "dry-run" only reports the savings; "apply" replaces the files.
+# (Sync PDFs also runs this automatically for any new PDF over 15 MB.)
+on:
+  push:   # TEMPORARY: lets the dry run start from the branch before merge; removed before merging
+    branches: [claude/research-paper-agent-jwd3km]
+    paths: [.github/workflows/compress_pdfs.yml]
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "dry-run = report only, apply = replace the files"
+        default: "dry-run"
+        type: choice
+        options: ["dry-run", "apply"]
+      min_mb:
+        description: "Only look at PDFs at least this big (MB)"
+        default: "10"
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  compress:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Ghostscript and poppler
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ghostscript poppler-utils
+
+      - name: Dry run
+        if: github.event.inputs.mode != 'apply'
+        env:
+          MIN_MB: ${{ github.event.inputs.min_mb || '10' }}
+        run: python compress_pdfs.py --dry-run --min-mb "$MIN_MB"
+
+      - name: Compress and push
+        if: github.event.inputs.mode == 'apply'
+        env:
+          MIN_MB: ${{ github.event.inputs.min_mb || '10' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            python compress_pdfs.py --min-mb "$MIN_MB"
+            git add pdfs
+            if git diff --cached --quiet; then
+              echo "Nothing to commit."
+              exit 0
+            fi
+            git commit -m "chore: compress large PDFs"
+            if git push; then
+              echo "Pushed on attempt $attempt."
+              exit 0
+            fi
+            echo "Push rejected on attempt $attempt - retrying in $((attempt * 4))s..."
+            sleep $((attempt * 4))
+          done
+          echo "All push attempts failed."
+          exit 1
