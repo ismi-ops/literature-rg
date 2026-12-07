@@ -26892,5 +26892,136 @@
         "orcid": "0000-0003-1580-7491"
       }
     ]
+  },
+  {
+    "title": "Single-Cell Transcriptomic Analysis Reveals Novel Cell Signaling Networks in Human Embryonic Development",
+    "authors": "N. Arvinth",
+    "year": "2025",
+    "journal": "Frontiers in Life Sciences Research",
+    "type": "research",
+    "summary": "Even in the realm of human embryonic development, there is a fundamental hope to comprehend the complicated, cellular and molecular mechanisms that underlie this process. Here we report a comprehensive single cell transcriptomic analysis of early human embryos to build a map of the early signaling networks and dictate how different cell types develop. We profiled over 50,000 cells across critical time points in early embryogenesis, with high throughput single cell RNA sequencing (scRNA-seq), revealing transcriptomic signatures of ectoderm, mesoderm, endoderm, and extraembryonic lineages.",
+    "relevance": "Directly relevant to Cell Science's foundational interest in how cells acquire and maintain identity — gene regulatory networks, lineage specification, and embryonic patterning are central to understanding cell decision-making and fate in developmental contexts. Relevant to Cell Science's interest in tissue self-organization, emergent patterning, and the physical principles shaping biological structures.",
+    "tags": [
+      "development",
+      "morphogenesis",
+      "cell fate",
+      "single-cell",
+      "signaling dynamics",
+      "developmental biology"
+    ],
+    "doi": "",
+    "link": "https://www.semanticscholar.org/paper/1f34daa36adfe313fe3af1882b94de142cda8c8f",
+    "score": 10,
+    "added": "2026-12-07",
+    "pdf_link": "",
+    "source": "ss_recommendations",
+    "reasoning": "keyword match (no Anthropic API key)"
+  },
+  {
+    "title": "Advances and Challenges in Stem Cell–Derived Liver Organoid Research: From Developmental Biology to Translational Applications",
+    "authors": "Sungmin Kim, Yeojeong Jeong, Melisa Pak, Yewon Park, Sung-Hwan Moon",
+    "year": "2026",
+    "journal": "Stem Cells International",
+    "type": "review",
+    "summary": "Liver organoids are three‐dimensional in vitro systems that reproduce selected structural, cellular, and metabolic features of the human liver. Although recent advances in stem cell differentiation, extracellular matrix engineering, multicellular assembly, perfusion, and computational analysis have broadened their experimental utility, cross‐study comparison remains difficult because platform performance is often reported using nonharmonized measures of maturity, reproducibility, and scalability. This review therefore evaluates stem cell‐derived liver organoids through four linked dimensions—developmental fidelity, functional maturity, engineering controllability, and translational readiness—rather than treating increasing structural complexity as a surrogate for performance.",
+    "relevance": "Directly relevant to Cell Science's foundational interest in how cells acquire and maintain identity — gene regulatory networks, lineage specification, and embryonic patterning are central to understanding cell decision-making and fate in developmental contexts. Tangentially relevant to disease modeling using hiPSC lines.",
+    "tags": [
+      "development",
+      "organoid",
+      "multicellular",
+      "developmental biology"
+    ],
+    "doi": "10.1155/sci/8971230",
+    "link": "https://doi.org/10.1155/sci/8971230",
+    "score": 10,
+    "added": "2026-12-07",
+    "pdf_link": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1155/sci/8971230",
+    "source": "ss_recommendations",
+    "reasoning": "keyword match (no Anthropic API key)",
+    "author_data": [
+      {
+        "name": "Sungmin Kim",
+        "orcid": "0000-0002-3249-9075"
+      },
+      {
+        "name": "Yeojeong Jeong",
+        "orcid": "0009-0001-0236-4583"
+      },
+      {
+        "name": "Melisa Pak",
+        "orcid": "0009-0003-5909-3715"
+      },
+      {
+        "name": "Yewon Park",
+        "orcid": "0009-0003-3319-1296"
+      },
+      {
+        "name": "Sung-Hwan Moon",
+        "orcid": "0000-0003-1858-0261"
+      }
+    ]
+  },
+  {
+    "title": "The translational journey of human pluripotent stem cells",
+    "authors": "Vasanth Thamodaran, Roja K, Nimisha Goswami, Kiran Kumar Balu, Vibhaa Kokkanda Kumar, Rakesh Kumar Mishra",
+    "year": "2026",
+    "journal": "Frontiers in Cell and Developmental Biology",
+    "type": "review",
+    "summary": "Human pluripotent stem cells (hPSCs), comprising embryonic stem cells (ESCs) and induced pluripotent stem cells (iPSCs), have emerged as a versatile platform connecting developmental biology with disease modelling, drug discovery, and regenerative medicine. Their capacity for indefinite self-renewal and differentiation into derivatives of all three germ layers provides an essentially renewable source of human cells that are otherwise inaccessible from patients.",
+    "relevance": "Directly relevant to Cell Science's foundational interest in how cells acquire and maintain identity — gene regulatory networks, lineage specification, and embryonic patterning are central to understanding cell decision-making and fate in developmental contexts. Tangentially relevant to disease modeling using hiPSC lines.",
+    "tags": [
+      "stem cells",
+      "development",
+      "organoid",
+      "iPSC",
+      "developmental biology"
+    ],
+    "doi": "10.3389/fcell.2026.1978203",
+    "link": "https://doi.org/10.3389/fcell.2026.1978203",
+    "score": 9,
+    "added": "2026-12-07",
+    "pdf_link": "https://www.frontiersin.org/journals/cell-and-developmental-biology/articles/10.3389/fcell.2026.1978203/pdf",
+    "source": "ss_recommendations",
+    "reasoning": "keyword match (no Anthropic API key)",
+    "author_data": [
+      {
+        "name": "Vasanth Thamodaran"
+      },
+      {
+        "name": "Roja K"
+      },
+      {
+        "name": "Nimisha Goswami"
+      },
+      {
+        "name": "Kiran Kumar Balu"
+      },
+      {
+        "name": "Vibhaa Kokkanda Kumar"
+      },
+      {
+        "name": "Rakesh Kumar Mishra"
+      }
+    ]
+  },
+  {
+    "title": "Snap-Through Symmetry Breaking in Multicellular Aggregates",
+    "authors": "Martí Planasdemunt-Hospital, D. Oriola",
+    "year": "2026",
+    "journal": "",
+    "type": "research",
+    "summary": "Symmetry breaking is a fundamental process in biological organization. Yet the physical mechanisms that control its onset in multicellular systems remain poorly understood. Motivated by gastruloids -- multicellular aggregates in which cells differentiate and spontaneously break symmetry -- we study a two-phase viscoelastic solid drop as a minimal model of tissue polarization.",
+    "relevance": "Directly relevant to Cell Science's foundational interest in how cells acquire and maintain identity — gene regulatory networks, lineage specification, and embryonic patterning are central to understanding cell decision-making and fate in developmental contexts. Relevant to Cell Science's interest in emergent tissue organization and how multicellular systems self-pattern without external instruction.",
+    "tags": [
+      "development",
+      "multicellular"
+    ],
+    "doi": "",
+    "link": "https://www.semanticscholar.org/paper/50c638eeeb0d4e9a54cdfe8c5484ee27b0697a72",
+    "score": 8,
+    "added": "2026-12-07",
+    "pdf_link": "",
+    "source": "semantic_scholar",
+    "reasoning": "keyword match (no Anthropic API key)"
   }
 ]
