@@ -26846,5 +26846,51 @@
         "orcid": "0000-0001-7838-839X"
       }
     ]
+  },
+  {
+    "title": "The evolution of pluripotency: networks, diversification and vertebrate adaptation",
+    "authors": "Woranop Sukparangsi, Timo N. Kohler, Deanne J. Whitworth, Elena Morganti, Andrew Pask, Stephen Frankenberg, Joshua M. Brickman",
+    "year": "2026",
+    "journal": "Development",
+    "type": "review",
+    "summary": "Pluripotent cells exist as a continuum during early development and are characterized by their capacity to differentiate into all embryonic lineages. While this concept was initially defined based on the behaviour of mammalian pluripotent stem cells (PSCs) in vitro, pluripotency is essential for the construction of complex body plans across the animal kingdom through the generation of diverse cell types. In vitro, PSCs can be captured in discrete states as embryonic stem cells or through cellular reprogramming to generate induced pluripotent stem cells.",
+    "relevance": "Directly relevant to Cell Science's foundational interest in how cells acquire and maintain identity — gene regulatory networks, lineage specification, and embryonic patterning are central to understanding cell decision-making and fate in developmental contexts. Relevant to Cell Science's core work on hiPSC biology, pluripotent stem cell engineering, and stem cell-derived model systems.",
+    "tags": [
+      "stem cells",
+      "development"
+    ],
+    "doi": "10.1242/dev.205359",
+    "link": "https://doi.org/10.1242/dev.205359",
+    "score": 6,
+    "added": "2026-12-07",
+    "pdf_link": "",
+    "source": "semantic_scholar",
+    "reasoning": "keyword match (no Anthropic API key)",
+    "curated": true,
+    "author_data": [
+      {
+        "name": "Woranop Sukparangsi",
+        "orcid": "0000-0003-3499-3744"
+      },
+      {
+        "name": "Timo N. Kohler"
+      },
+      {
+        "name": "Deanne J. Whitworth"
+      },
+      {
+        "name": "Elena Morganti"
+      },
+      {
+        "name": "Andrew Pask"
+      },
+      {
+        "name": "Stephen Frankenberg"
+      },
+      {
+        "name": "Joshua M. Brickman",
+        "orcid": "0000-0003-1580-7491"
+      }
+    ]
   }
 ]
