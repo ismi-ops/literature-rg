@@ -9567,7 +9567,8 @@
       {
         "name": "Sadao Ota"
       }
-    ]
+    ],
+    "rejected": true
   },
   {
     "title": "Label-free ghost cytometry for manufacturing of cell therapy products",
@@ -26385,7 +26386,7 @@
   },
   {
     "title": "Accounts on Synthetic Cells",
-    "authors": "",
+    "authors": "Frontiers of Life Research Network, Sébastien Lecommandoux, Hamid Kellay, C. Axel Innis, Carole Lartigue, Joelle Amédée, Rosanna Le Scouarnec, Léonie Beaupère, Kevin Peyraud-Vicré, Paramita Chaudhuri, Seamoon Deb, Jitra-Marie Jittasevi, Chloé Manseau, Eloise Equy, Colin Bonduelle, Emmanuel Ibarboure, Elisabeth Garanger, Thomas Salez, Vandana Sharma, Antoine Aubret, Ulysse Delabre, Valérie Desvergnes, Jeanne Leblond Chain, Mikayel Aznauryan, Stéphane Arbault, Antoine Loquet, Yann Fichou, Anne Devin, Patrick Paumard, Sven J. Saupe, Amine Maarouf, Damien Coudreuse, Vivien Willems, Zi Lin, Eleni Kopsini, Esra Baydar, Jose Fojo, Emmanuel Joseph, Cristian Villalobos-Concha, Laura Alvarez, Jacques Leng, Thomas Beneyton, Etienne Ducrot, Aurore Dupin, Nicolas Martin, Hugo De Oliveira, Harald Wodrich, Bastien Lambert, Laure Beven, Pierre Nassoy, Jean-Christophe Baret",
     "year": "2026",
     "journal": "ArXiv",
     "type": "research",
@@ -26404,7 +26405,162 @@
     "reasoning": "keyword match (no Anthropic API key)",
     "curated": true,
     "preprint": true,
-    "preprint_checked": "2026-11-25"
+    "preprint_checked": "2026-11-25",
+    "author_data": [
+      {
+        "name": "Frontiers of Life Research Network"
+      },
+      {
+        "name": "Sébastien Lecommandoux"
+      },
+      {
+        "name": "Hamid Kellay"
+      },
+      {
+        "name": "C. Axel Innis"
+      },
+      {
+        "name": "Carole Lartigue"
+      },
+      {
+        "name": "Joelle Amédée"
+      },
+      {
+        "name": "Rosanna Le Scouarnec"
+      },
+      {
+        "name": "Léonie Beaupère"
+      },
+      {
+        "name": "Kevin Peyraud-Vicré"
+      },
+      {
+        "name": "Paramita Chaudhuri"
+      },
+      {
+        "name": "Seamoon Deb"
+      },
+      {
+        "name": "Jitra-Marie Jittasevi"
+      },
+      {
+        "name": "Chloé Manseau"
+      },
+      {
+        "name": "Eloise Equy"
+      },
+      {
+        "name": "Colin Bonduelle"
+      },
+      {
+        "name": "Emmanuel Ibarboure"
+      },
+      {
+        "name": "Elisabeth Garanger"
+      },
+      {
+        "name": "Thomas Salez"
+      },
+      {
+        "name": "Vandana Sharma"
+      },
+      {
+        "name": "Antoine Aubret"
+      },
+      {
+        "name": "Ulysse Delabre"
+      },
+      {
+        "name": "Valérie Desvergnes"
+      },
+      {
+        "name": "Jeanne Leblond Chain"
+      },
+      {
+        "name": "Mikayel Aznauryan"
+      },
+      {
+        "name": "Stéphane Arbault"
+      },
+      {
+        "name": "Antoine Loquet"
+      },
+      {
+        "name": "Yann Fichou"
+      },
+      {
+        "name": "Anne Devin"
+      },
+      {
+        "name": "Patrick Paumard"
+      },
+      {
+        "name": "Sven J. Saupe"
+      },
+      {
+        "name": "Amine Maarouf"
+      },
+      {
+        "name": "Damien Coudreuse"
+      },
+      {
+        "name": "Vivien Willems"
+      },
+      {
+        "name": "Zi Lin"
+      },
+      {
+        "name": "Eleni Kopsini"
+      },
+      {
+        "name": "Esra Baydar"
+      },
+      {
+        "name": "Jose Fojo"
+      },
+      {
+        "name": "Emmanuel Joseph"
+      },
+      {
+        "name": "Cristian Villalobos-Concha"
+      },
+      {
+        "name": "Laura Alvarez"
+      },
+      {
+        "name": "Jacques Leng"
+      },
+      {
+        "name": "Thomas Beneyton"
+      },
+      {
+        "name": "Etienne Ducrot"
+      },
+      {
+        "name": "Aurore Dupin"
+      },
+      {
+        "name": "Nicolas Martin"
+      },
+      {
+        "name": "Hugo De Oliveira"
+      },
+      {
+        "name": "Harald Wodrich"
+      },
+      {
+        "name": "Bastien Lambert"
+      },
+      {
+        "name": "Laure Beven"
+      },
+      {
+        "name": "Pierre Nassoy"
+      },
+      {
+        "name": "Jean-Christophe Baret"
+      }
+    ]
   },
   {
     "title": "Organoids and organs-on-a-chip as new approach methodologies at the convergence of cell biology and bioengineering",
