@@ -1,0 +1,152 @@
+{
+ "10-1016-j-cell-2023-11-041.pdf": {
+  "reason": "",
+  "result": "compressed",
+  "sha": "b84acd69bdf5640974a1132cffaf75bb0556f64470b3a7939fc21afdb9824672"
+ },
+ "10-1016-j-cell-2025-02-015.pdf": {
+  "reason": "not meaningfully smaller",
+  "result": "kept",
+  "sha": "7974d8ccfbdaee19a60721cb5dcc2330b9a29cc6b405582dd0eb9e47e66288ff"
+ },
+ "10-1016-j-cell-2025-02-028.pdf": {
+  "reason": "",
+  "result": "compressed",
+  "sha": "6ba978fbeb847f24c7d8fb1c1823c9f9e003e67c7e78a5c7be1127369c41e89b"
+ },
+ "10-1016-j-cell-2026-06-009.pdf": {
+  "reason": "",
+  "result": "compressed",
+  "sha": "82daeac339dd8f1b2e904a0b09e0af2baabd57ec5c72c7ceaa6b11a822016240"
+ },
+ "10-1016-j-celrep-2025-116355.pdf": {
+  "reason": "",
+  "result": "compressed",
+  "sha": "1b01c7669ec0c0bdbe9b44e35b4247d5699256f4530a1a1c56d8c5078b58f49e"
+ },
+ "10-1016-j-cels-2026-101703.pdf": {
+  "reason": "",
+  "result": "compressed",
+  "sha": "a8e26bbaf17ba829ecbdc09f1e1ab4f25856396a130b5d5c8a2730576acf8841"
+ },
+ "10-1016-j-ejcb-2023-151367.pdf": {
+  "reason": "",
+  "result": "compressed",
+  "sha": "c15f66aed97926a81d11d360bb24ff0888b247cd1284cee323a8bd5b04865066"
+ },
+ "10-1016-j-semcdb-2026-103668.pdf": {
+  "reason": "",
+  "result": "compressed",
+  "sha": "c464fc18bb285c656d9e093295eb396d8c36acd31ab40b275a58d1276c8d4170"
+ },
+ "10-1038-s41467-025-60780-8.pdf": {
+  "reason": "",
+  "result": "compressed",
+  "sha": "f54f0f2f030289e4f350aa63905519ef8c5bafd148565ef830a79aac7c142ca6"
+ },
+ "10-1038-s41467-026-75506-7.pdf": {
+  "reason": "not meaningfully smaller",
+  "result": "kept",
+  "sha": "fe94b95a7d98505cceeff00bf2eaa7b3b1b0036329f1afca0ef67efd468ca0b3"
+ },
+ "10-1038-s41556-025-01767-x.pdf": {
+  "reason": "",
+  "result": "compressed",
+  "sha": "f729b2dfa57a1b8d3483906f22f3ea4d55d1fb613306c2ffdbbbe162d51262c5"
+ },
+ "10-1038-s41556-025-01831-6.pdf": {
+  "reason": "",
+  "result": "compressed",
+  "sha": "38236e8c816d113f3af07d7463719ec874862b4987627c8e7aa65c88d8963638"
+ },
+ "10-1038-s41556-025-01832-5.pdf": {
+  "reason": "not meaningfully smaller",
+  "result": "kept",
+  "sha": "748ae6d02ea1ceafbc81df8fd43204ad45c2bca15cd84d2a64b4691ec8362486"
+ },
+ "10-1038-s41556-026-01954-4.pdf": {
+  "reason": "",
+  "result": "compressed",
+  "sha": "0606ed3a34c84347caf74c7f2cdeaab2ec7f47ab0681ab7a43c77cee4738fbeb"
+ },
+ "10-1038-s41586-021-03356-y.pdf": {
+  "reason": "",
+  "result": "compressed",
+  "sha": "ba7ffc75718429320c3325db471c4f2384293ce1f45f8504adc379ba0ef0ce02"
+ },
+ "10-1038-s41586-021-03372-y.pdf": {
+  "reason": "",
+  "result": "compressed",
+  "sha": "b43d78bddf31ef7e56a275be2b3b38cadf48448ae40cc46d13efbb3cbc6e2cb6"
+ },
+ "10-1038-s41586-021-04204-9.pdf": {
+  "reason": "",
+  "result": "compressed",
+  "sha": "35c8a92d8cb6748f0c1dbf5313c2c0bf5a84de170af473f18f8281db28328edb"
+ },
+ "10-1038-s41586-021-04267-8.pdf": {
+  "reason": "",
+  "result": "compressed",
+  "sha": "09b4ebdd51e625a7946f2dd7464b137a46ac39cb448053d08c69e2686d59653c"
+ },
+ "10-1038-s41586-022-05246-3.pdf": {
+  "reason": "",
+  "result": "compressed",
+  "sha": "d37e7607aceb9b3be7b75a409b88678f16e75442386dc54605e014cd0dd6861c"
+ },
+ "10-1038-s41586-023-06368-y.pdf": {
+  "reason": "",
+  "result": "compressed",
+  "sha": "0851db1b963e957e0e7ca5cde1233f1a388c9e63fa494e28d46412720358d135"
+ },
+ "10-1038-s41586-025-09255-w.pdf": {
+  "reason": "",
+  "result": "compressed",
+  "sha": "8f9db89d728274baca9ceecef4933cf52ea0acacde2f5486771622c67e48a66a"
+ },
+ "10-1038-s44318-026-00807-y.pdf": {
+  "reason": "",
+  "result": "compressed",
+  "sha": "b07058c7d7d6922a1affa7642c83ef9991946bb691e4f3efaa0034636eb246d8"
+ },
+ "10-1073-pnas-2305283120.pdf": {
+  "reason": "",
+  "result": "compressed",
+  "sha": "f12966fa8ee2f3facf6c96df00ea702075a9bb4e4e23f16b649f0b41667fea8f"
+ },
+ "10-1073-pnas-2415674122.pdf": {
+  "reason": "",
+  "result": "compressed",
+  "sha": "bda7d6e19d7a4009a36f125c376ba2aec6bb31776707562fb6f1c2282b86d804"
+ },
+ "10-1126-sciadv-aed0587.pdf": {
+  "reason": "not meaningfully smaller",
+  "result": "kept",
+  "sha": "5bcc92726cdc7ffddce394fc2de5f74835bb562012ef458583db9aa217ad182f"
+ },
+ "10-1126-science-adu5646.pdf": {
+  "reason": "",
+  "result": "compressed",
+  "sha": "b7b0574899b55cd18e809a6b3c7c345bf9c55dea705dca04326125a7a1088024"
+ },
+ "10-1371-journal-pcbi-1012090.pdf": {
+  "reason": "",
+  "result": "compressed",
+  "sha": "e610fd65526afe6a8134fdf72c9227efeaad9d0f310c4ec4692731e2fbb53bb1"
+ },
+ "10-21105-joss-07882.pdf": {
+  "reason": "",
+  "result": "compressed",
+  "sha": "c8899da9fbaca6d8ac8608eec94b5ef2f6d35904672e4bca25352a93681f8f5b"
+ },
+ "large-scale-control-over-collective-cell-migration-using-lig.pdf": {
+  "reason": "",
+  "result": "compressed",
+  "sha": "62bcf4bf7320d267dc284666f7d825bc44201f287f44f8915b8618397724ce49"
+ },
+ "mechanical-forces-across-compartments-coordinate-cell-shape.pdf": {
+  "reason": "",
+  "result": "compressed",
+  "sha": "aac24692cfa1cacc90c1678218d6c1ed613135c23b89757f42d7f6755d2df7c3"
+ }
+}
