@@ -1,10 +1,360 @@
 {
-  "updated": "2026-11-06",
+  "updated": "2026-12-02",
   "publications": [
     {
       "title": "Geometry-aware modeling with cellPACK for evaluating spatial trends in intracellular organization",
       "doi": "10.1002/pro.70832",
       "source": "manual"
+    },
+    {
+      "title": "Hierarchy of spindle forces in prometaphase",
+      "doi": "10.64898/2026.10.28.762694",
+      "source": "pubmed"
+    },
+    {
+      "title": "Effect of high mobility group box-1 on receptor for advanced glycation endproducts (RAGE) and toll-like receptor-4 (TLR4) diffusion and signaling",
+      "doi": "10.1088/1478-3975/ae9030",
+      "source": "pubmed"
+    },
+    {
+      "title": "A human induced pluripotent stem cell model for the holistic study of epithelial-to-mesenchymal transitions",
+      "doi": "10.1016/j.bpj.2015.05.019",
+      "source": "pubmed"
+    },
+    {
+      "title": "Search, organize, aggregate and share image data with BioFile Finder (BFF)",
+      "doi": "10.1038/s41592-026-03130-w",
+      "source": "pubmed"
+    },
+    {
+      "title": "Beta-Adrenergic Stimulation and MYH7 G256E Mutant Gene Dosage Drive Hypertrophic Cardiomyopathy Phenotype Penetrance",
+      "doi": "10.64898/2026.06.02.729411",
+      "source": "pubmed"
+    },
+    {
+      "title": "Multi-omic profiling of human antibody-secreting cells reveals diverse subsets sustain durable humoral immunity",
+      "doi": "10.1016/j.cell.2018.08.039",
+      "source": "pubmed"
+    },
+    {
+      "title": "Better reporting is better science: Community-defined minimal reporting requirements for light microscopy",
+      "doi": "10.1083/jcb.202601032",
+      "source": "pubmed"
+    },
+    {
+      "title": "Integration and harmonization of cell shape images for generative modeling",
+      "doi": "10.1016/j.cell.2025.06.008",
+      "source": "pubmed"
+    },
+    {
+      "title": "Nuclei sense complex tissue shape and direct intestinal stem cell fate",
+      "doi": "10.1016/j.stemcr.2018.12.001",
+      "source": "pubmed"
+    },
+    {
+      "title": "Effect of amyloid-beta 1-40 and 1-42 peptides on the lateral diffusion and signaling of receptor for advanced glycation endproducts (RAGE)",
+      "doi": "10.1016/j.bbamem.2025.184485",
+      "source": "pubmed"
+    },
+    {
+      "title": "Interpretable representation learning for 3D multi-piece intracellular structures using point clouds",
+      "doi": "10.1038/s41592-025-02729-9",
+      "source": "pubmed"
+    },
+    {
+      "title": "Colony context and size-dependent compensation mechanisms give rise to variations in nuclear growth trajectories",
+      "doi": "10.1111/j.2517-6161.1996.tb02080.x",
+      "source": "pubmed"
+    },
+    {
+      "title": "Mesoscale molecular assembly is favored by the active, crowded cytoplasm",
+      "doi": "10.1103/prxlife.2.033001",
+      "source": "pubmed"
+    },
+    {
+      "title": "Enabling global image data sharing in the life sciences",
+      "doi": "10.1101/2023.02.17.528834",
+      "source": "pubmed"
+    },
+    {
+      "title": "Comparing simulations of actin filament compression reveals tradeoff between computational cost and capturing supertwist",
+      "doi": "10.1073/pnas.1812053116",
+      "source": "pubmed"
+    },
+    {
+      "title": "Mitochondrial protein heterogeneity stems from the stochastic nature of co-translational protein targeting in cell senescence",
+      "doi": "10.1371/journal.pcbi.1003108",
+      "source": "pubmed"
+    },
+    {
+      "title": "PhysiCell Studio: a graphical tool to make agent-based modeling more accessible",
+      "doi": "10.1101/2022.06.24.497566",
+      "source": "pubmed"
+    },
+    {
+      "title": "Establishing a conceptual framework for holistic cell states and state transitions",
+      "doi": "10.1016/j.cell.2024.04.035",
+      "source": "pubmed"
+    },
+    {
+      "title": "Incomplete-penetrant hypertrophic cardiomyopathy MYH7 G256E mutation causes hypercontractility and elevated mitochondrial respiration",
+      "doi": "10.1073/pnas.2318413121",
+      "source": "pubmed"
+    },
+    {
+      "title": "Harmonizing the Generation and Pre-publication Stewardship of FAIR bioimage data",
+      "doi": "10.5281/zenodo.7018750",
+      "source": "pubmed"
+    },
+    {
+      "title": "Understanding metric-related pitfalls in image analysis validation",
+      "doi": "10.3115/1072064.1072067",
+      "source": "pubmed"
+    },
+    {
+      "title": "Automated human induced pluripotent stem cell culture and sample preparation for 3D live-cell microscopy",
+      "doi": "10.1038/s41596-023-00912-w",
+      "source": "pubmed"
+    },
+    {
+      "title": "An arginine-rich nuclear localization signal (ArgiNLS) strategy for streamlined image segmentation of single-cells",
+      "doi": "10.1073/pnas.2000942117",
+      "source": "pubmed"
+    },
+    {
+      "title": "Community-developed checklists for publishing images and image analyses",
+      "doi": "10.5281/zenodo.7628604",
+      "source": "pubmed"
+    },
+    {
+      "title": "When seeing is not believing: application-appropriate validation matters for quantitative bioimage analysis",
+      "doi": "10.1038/s41592-023-01881-4",
+      "source": "pubmed"
+    },
+    {
+      "title": "OME-Zarr: a cloud-optimized bioimaging file format with international community support",
+      "doi": "10.1038/nmeth.4326",
+      "source": "pubmed"
+    },
+    {
+      "title": "Building the next generation of virtual cells to understand cellular biology",
+      "doi": "10.1016/j.bpj.2018.08.007",
+      "source": "pubmed"
+    },
+    {
+      "title": "Reporting reproducible imaging protocols",
+      "doi": "10.1038/nmeth.2019",
+      "source": "pubmed"
+    },
+    {
+      "title": "Integrated intracellular organization and its variations in human iPS cells",
+      "doi": "10.11613/BM.2013.018",
+      "source": "pubmed"
+    },
+    {
+      "title": "The dawn of interoperating spatial models in cell biology",
+      "doi": "10.1016/j.copbio.2022.102838",
+      "source": "pubmed"
+    },
+    {
+      "title": "BioSimulators: a central registry of simulation engines and services for recommending specific tools",
+      "doi": "10.1093/nar/gkac331",
+      "source": "pubmed"
+    },
+    {
+      "title": "The Simularium Viewer: an interactive online tool for sharing spatiotemporal biological models",
+      "doi": "10.1038/s41592-022-01442-1",
+      "source": "pubmed"
+    },
+    {
+      "title": "PharmVar GeneFocus: CYP3A5",
+      "doi": "10.1124/dmd.31.7.938",
+      "source": "pubmed"
+    },
+    {
+      "title": "The new era of quantitative cell imaging-challenges and opportunities",
+      "doi": "10.1101/2021.03.31.437984",
+      "source": "pubmed"
+    },
+    {
+      "title": "A deep generative model of 3D single-cell organization",
+      "doi": "10.1038/s41592-018-0229-2",
+      "source": "pubmed"
+    },
+    {
+      "title": "Author Correction: Towards community-driven metadata standards for light microscopy: tiered specifications extending the OME model",
+      "doi": "10.1038/s41592-021-01386-y",
+      "source": "pubmed"
+    },
+    {
+      "title": "Towards community-driven metadata standards for light microscopy: tiered specifications extending the OME model",
+      "doi": "10.5281/zenodo.4711229",
+      "source": "pubmed"
+    },
+    {
+      "title": "It's time to incorporate diversity into our basic science and disease models",
+      "doi": "10.1038/s41556-021-00803-w",
+      "source": "pubmed"
+    },
+    {
+      "title": "Formation of nuclear condensates by the Mediator complex subunit Med15 in mammalian cells",
+      "doi": "10.1016/j.canlet.2018.11.006",
+      "source": "pubmed"
+    },
+    {
+      "title": "CellProfiler 4: improvements in speed, utility and usability",
+      "doi": "10.1038/s41592-020-01018-x",
+      "source": "pubmed"
+    },
+    {
+      "title": "A mechanism for sarcomere breathing: volume change and advective flow within the myofilament lattice",
+      "doi": "10.1016/j.bpj.2021.08.006",
+      "source": "pubmed"
+    },
+    {
+      "title": "A comprehensive analysis of gene expression changes in a high replicate and open-source dataset of differentiating hiPSC-derived cardiomyocytes",
+      "doi": "10.1089/omi.2011.0118",
+      "source": "pubmed"
+    },
+    {
+      "title": "QUAREP-LiMi: A community-driven initiative to establish guidelines for quality assessment and reproducibility for instruments and images in light microscopy",
+      "doi": "10.1038/s41592-021-01156-w",
+      "source": "pubmed"
+    },
+    {
+      "title": "Cell states beyond transcriptomics: Integrating structural organization and gene expression in hiPSC-derived cardiomyocytes",
+      "doi": "10.1016/j.cels.2021.05.001",
+      "source": "pubmed"
+    },
+    {
+      "title": "In vivo X-ray diffraction and simultaneous EMG reveal the time course of myofilament lattice dilation and filament stretch",
+      "doi": "10.1016/j.abb.2014.12.033",
+      "source": "pubmed"
+    },
+    {
+      "title": "A Bayesian framework for the detection of diffusive heterogeneity",
+      "doi": "10.1038/nprot.2011.436",
+      "source": "pubmed"
+    },
+    {
+      "title": "Expanding Precompetitive Multisector Collaborations to Advance Drug Development and Pharmacogenomics",
+      "doi": "10.1002/cpt.1691",
+      "source": "pubmed"
+    },
+    {
+      "title": "DLITE Uses Cell-Cell Interface Movement to Better Infer Cell-Cell Tensions",
+      "doi": "10.1101/161950",
+      "source": "pubmed"
+    },
+    {
+      "title": "Generation of Macrophages from Cynomolgus-Monkey Bone Marrow as a Model to Evaluate Effects of Drugs on Innate Immunity",
+      "doi": "10.1002/cptx.74",
+      "source": "pubmed"
+    },
+    {
+      "title": "Fluorescent Gene Tagging of Transcriptionally Silent Genes in hiPSCs",
+      "doi": "10.1016/j.stemcr.2019.03.001",
+      "source": "pubmed"
+    },
+    {
+      "title": "The Resting Potential and K+ Currents in Primary Human Articular Chondrocytes",
+      "doi": "10.1006/bbrc.1997.6661",
+      "source": "pubmed"
+    },
+    {
+      "title": "Label-free prediction of three-dimensional fluorescence images from transmitted-light microscopy",
+      "doi": "10.1101/236463",
+      "source": "pubmed"
+    },
+    {
+      "title": "Endogenous Protein Tagging in Human Induced Pluripotent Stem Cells Using CRISPR/Cas9",
+      "doi": "10.3791/58130",
+      "source": "pubmed"
+    },
+    {
+      "title": "Spatial Scale and Structural Heterogeneity in Skeletal Muscle Performance",
+      "doi": "10.1093/icb/icy057",
+      "source": "pubmed"
+    },
+    {
+      "title": "CellProfiler 3.0: Next-generation image processing for biology",
+      "doi": "10.1091/mbc.E17-03-0209",
+      "source": "pubmed"
+    },
+    {
+      "title": "A Spatially Explicit Model Shows How Titin Stiffness Modulates Muscle Mechanics and Energetics",
+      "doi": "10.5281/zenodo.1207224",
+      "source": "pubmed"
+    },
+    {
+      "title": "Can Strain Dependent Inhibition of Cross-Bridge Binding Explain Shifts in Optimum Muscle Length?",
+      "doi": "10.1093/icb/icy050",
+      "source": "pubmed"
+    },
+    {
+      "title": "Methods for imaging mammalian mitochondrial morphology: A prospective on MitoGraph",
+      "doi": "10.3791/50558",
+      "source": "pubmed"
+    },
+    {
+      "title": "Systematic Testing of Belief-Propagation Estimates for Absolute Free Energies in Atomistic Peptides and Proteins",
+      "doi": "10.1021/acs.jctc.7b00775",
+      "source": "pubmed"
+    },
+    {
+      "title": "Contact guidance persists under myosin inhibition due to the local alignment of adhesions and individual protrusions",
+      "doi": "10.1114/1.226",
+      "source": "pubmed"
+    },
+    {
+      "title": "Oxygen-limited metabolism in the methanotroph Methylomicrobium buryatense 5GB1C",
+      "doi": "10.1128/AEM.03724-15",
+      "source": "pubmed"
+    },
+    {
+      "title": "Actin-based protrusions of migrating neutrophils are intrinsically lamellar and facilitate direction changes",
+      "doi": "10.1083/jcb.82.2.517",
+      "source": "pubmed"
+    },
+    {
+      "title": "Inverse estimation of cardiac activation times via gradient-based optimization",
+      "doi": "10.1002/cnm.2919",
+      "source": "pubmed"
+    },
+    {
+      "title": "Importance of material parameters and strain energy function on the wall stresses in the left ventricle",
+      "doi": "10.1080/10255842.2017.1347160",
+      "source": "pubmed"
+    },
+    {
+      "title": "Whole cell maps chart a course for 21st-century cell biology",
+      "doi": "10.1126/science.aan5955",
+      "source": "pubmed"
+    },
+    {
+      "title": "Single-Cell Profiling of an In Vitro Model of Human Interneuron Development Reveals Temporal Dynamics of Cell Type Production and Maturation",
+      "doi": "10.1016/j.neuron.2017.02.014",
+      "source": "pubmed"
+    },
+    {
+      "title": "Ventricular Microanatomy, Arrhythmias, and the Electrochemical Driving Force for Na+: Is There a Need for Flipped Learning?",
+      "doi": "10.1161/CIRCEP.117.004955",
+      "source": "pubmed"
+    },
+    {
+      "title": "Interdisciplinary Team Science in Cell Biology",
+      "doi": "10.1016/j.tcb.2016.07.007",
+      "source": "pubmed"
+    },
+    {
+      "title": "Cellular Biophysics",
+      "doi": "10.1016/j.bpj.2016.02.002",
+      "source": "pubmed"
+    },
+    {
+      "title": "Integrated, multi-scale, spatial-temporal cell biology--A next step in the post genomic era",
+      "doi": "10.1016/j.ymeth.2015.09.007",
+      "source": "pubmed"
     }
   ]
 }
