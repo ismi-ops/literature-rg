@@ -27179,5 +27179,53 @@
     "pdf_link": "",
     "source": "semantic_scholar",
     "reasoning": "keyword match (no Anthropic API key)"
+  },
+  {
+    "title": "High-throughput single-transcription factor-mediated direct cell-fate engineering",
+    "authors": "Yee-Jin Jang, Muyoung Lee, Jonghwan Kim",
+    "year": "2026",
+    "journal": "Experimental and Molecular Medicine",
+    "type": "review",
+    "summary": "Engineering cell identity has transitioned from descriptive developmental biology into a predictable, quantitative discipline. Central to this transition is the discovery that single transcription factors (TFs) can act as master regulators, capable of bypassing hierarchical developmental constraints to directly reprogram cell fate. Although early studies relied on candidate-based approaches, recent technological advances in high-throughput methods and single-cell multi-omics have revolutionized the field.",
+    "relevance": "Directly relevant to Cell Science's foundational interest in how cells acquire and maintain identity — gene regulatory networks, lineage specification, and embryonic patterning are central to understanding cell decision-making and fate in developmental contexts. Tangentially relevant to disease modeling using hiPSC lines.",
+    "tags": [
+      "stem cells",
+      "development",
+      "cell fate",
+      "single-cell",
+      "methods",
+      "developmental biology"
+    ],
+    "doi": "10.1038/s12276-026-01884-z",
+    "link": "https://doi.org/10.1038/s12276-026-01884-z",
+    "score": 10,
+    "added": "2026-12-14",
+    "pdf_link": "https://www.nature.com/articles/s12276-026-01884-z.pdf",
+    "source": "ss_recommendations",
+    "reasoning": "keyword match (no Anthropic API key)"
+  },
+  {
+    "title": "Inferring cell-cell signaling interaction by integrating spatiotemporal dynamics of gene expression and cell morphology",
+    "authors": "Yi-Xuan Chen, Hong-Li Wang, Guo-Ye Guan",
+    "year": "2026",
+    "journal": "",
+    "type": "research",
+    "summary": "Intercellular signal transduction, where ligands bind to receptors to trigger cellular responses, is a crucial regulatory mechanism for a wide range of physiological processes. However, constrained by the molecular complexity and technological difficulties, it remains challenging to systematically resolve ligand-receptor cell pairs and link them to downstream physiological events. Here, we developed a data-driven computational framework integrating single-cell gene expression profiles, spatial constraints, and three-dimensional cell morphology to systematically infer cell-cell signaling events.",
+    "relevance": "Directly relevant to understanding how cells send and receive signals from neighbors — foundational for collective cell decision-making and multicellular coordination, both core Cell Science themes. Relevant to Cell Science's interest in tissue self-organization, emergent patterning, and the physical principles shaping biological structures.",
+    "tags": [
+      "development",
+      "morphology",
+      "single-cell",
+      "multicellular",
+      "morphodynamics",
+      "WNT signaling"
+    ],
+    "doi": "",
+    "link": "https://www.semanticscholar.org/paper/61897e4f5d0e4de550ef85652c1f6e50ccdb1cd8",
+    "score": 8,
+    "added": "2026-12-14",
+    "pdf_link": "",
+    "source": "semantic_scholar",
+    "reasoning": "keyword match (no Anthropic API key)"
   }
 ]
