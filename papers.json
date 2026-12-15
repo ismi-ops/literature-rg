@@ -6471,7 +6471,7 @@
     "link": "https://arxiv.org/abs/2503.00450",
     "score": 1,
     "added": "2026-10-15",
-    "pdf_link": "",
+    "pdf_link": "https://arxiv.org/pdf/2503.00450",
     "source": "author_tracker",
     "reasoning": "keyword match (no Anthropic API key)",
     "preprint": true,
@@ -27227,5 +27227,94 @@
     "pdf_link": "",
     "source": "semantic_scholar",
     "reasoning": "keyword match (no Anthropic API key)"
+  },
+  {
+    "title": "Matrices That Transmit Load: Biomaterial Design for Load-Bearing and Interfacial Musculoskeletal Organoids",
+    "authors": "Minju Kim, Seihyun Park, Seunghun S Lee",
+    "year": "2026",
+    "journal": "ACS biomaterials science & engineering",
+    "type": "research",
+    "summary": "Organoid technology was established first for epithelial tissues and has since been extended to musculoskeletal tissues, largely using matrices developed for epithelial culture. Epithelial organoids are typically grown in soft, rapidly stress-relaxing, proteolytically degradable gels, because these properties permit the budding, lumen formation, and symmetry breaking on which epithelial self-organization depends. Mature bone, cartilage, tendon, and skeletal muscle additionally require stiffness, mineral nucleation (in bone), restricted dispersal of condensing progenitors, and a continuous path for tensile or compressive load transfer.",
+    "relevance": "Relevant to Cell Science's interest in emergent tissue organization and how multicellular systems self-pattern without external instruction. Relevant to lumen morphogenesis, lumenoid self-organization, organoid systems, and live imaging of three-dimensional culture morphodynamics.",
+    "tags": [
+      "development",
+      "self-organization",
+      "organoid"
+    ],
+    "doi": "10.1021/acsbiomaterials.6c01586",
+    "link": "https://doi.org/10.1021/acsbiomaterials.6c01586",
+    "score": 7,
+    "added": "2026-12-15",
+    "pdf_link": "",
+    "source": "pubmed",
+    "reasoning": "keyword match (no Anthropic API key)"
+  },
+  {
+    "title": "Physical context shapes morphogen patterning in human neuroepithelial organoids",
+    "authors": "Chunling Tang, Maxime Berg, Suzette T. Lust, Mu H. Yuan, Xinhui Wang, Cong Wang, Gozde Sahin, Stefan Giselbrecht et al.",
+    "year": "2026",
+    "journal": "Science advances",
+    "type": "research",
+    "summary": "During neuroepithelial development, morphogen gradients pattern tissues within defined spatial domains, yet how tissue-scale physical properties influence developmental patterning beyond molecular fate specification remains unclear. Using human induced pluripotent stem cell-derived neuroepithelial organoids, we examine how mechanical stiffness and geometric confinement intersect with morphogen-driven patterning. We find that stiffness-associated differences in floor plate (FOXA2",
+    "relevance": "Relevant to lumen morphogenesis, lumenoid self-organization, organoid systems, and live imaging of three-dimensional culture morphodynamics. Relevant to Cell Science's core work on hiPSC biology, pluripotent stem cell engineering, and stem cell-derived model systems.",
+    "tags": [
+      "development",
+      "organoid"
+    ],
+    "doi": "10.1126/sciadv.aeg4680",
+    "link": "https://doi.org/10.1126/sciadv.aeg4680",
+    "score": 7,
+    "added": "2026-12-15",
+    "pdf_link": "https://www.science.org/doi/pdf/10.1126/sciadv.aeg4680?download=true",
+    "source": "pubmed",
+    "reasoning": "keyword match (no Anthropic API key)",
+    "author_data": [
+      {
+        "name": "Chunling Tang",
+        "orcid": "0000-0002-5930-8742"
+      },
+      {
+        "name": "Maxime Berg",
+        "orcid": "0000-0003-1403-1978"
+      },
+      {
+        "name": "Suzette T. Lust",
+        "orcid": "0000-0002-3399-596X"
+      },
+      {
+        "name": "Mu H. Yuan"
+      },
+      {
+        "name": "Xinhui Wang",
+        "orcid": "0009-0000-9920-6778"
+      },
+      {
+        "name": "Cong Wang"
+      },
+      {
+        "name": "Gozde Sahin",
+        "orcid": "0000-0001-8712-947X"
+      },
+      {
+        "name": "Stefan Giselbrecht",
+        "orcid": "0000-0002-1354-0167"
+      },
+      {
+        "name": "Ciro Chiappini",
+        "orcid": "0000-0002-9893-4359"
+      },
+      {
+        "name": "Joana F. Neves",
+        "orcid": "0000-0001-5842-4162"
+      },
+      {
+        "name": "Nicholas A. Kurniawan",
+        "orcid": "0000-0003-0473-0222"
+      },
+      {
+        "name": "Eileen Gentleman",
+        "orcid": "0000-0003-0447-5137"
+      }
+    ]
   }
 ]
